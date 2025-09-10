@@ -1,0 +1,332 @@
+[
+  {
+    "id": "f7b8a9c0-7777-8888-9999-000011112222",
+    "date": "2025-09-03T09:16:00.000Z",
+    "text": "Det går fint, tak! Hvordan kan jeg hjælpe dig?",
+    "sender": "chatbot"
+  },
+  {
+    "id": "aabbccdd-1234-5678-9101-112131415161",
+    "date": "2025-09-03T09:17:00.000Z",
+    "text": "Kan du vise mig dagens vejr?",
+    "sender": "user"
+  },
+  {
+    "id": "bbccddee-2233-4455-6677-889900001111",
+    "date": "2025-09-03T09:17:05.000Z",
+    "text": "Selvfølgelig! Her er vejrudsigten for i dag...",
+    "sender": "chatbot"
+  },
+  {
+    "id": "ccddeeff-3344-5566-7788-990011112222",
+    "date": "2025-09-03T09:18:00.000Z",
+    "text": "Tak for hjælpen!",
+    "sender": "user"
+  },
+  {
+    "id": "ddeeff00-4455-6677-8899-001122334455",
+    "date": "2025-09-03T09:18:10.000Z",
+    "text": "Det var så lidt. Spørg endelig igen!",
+    "sender": "chatbot"
+  },
+  {
+    "id": "61fafbb6-0501-48e2-a35c-aa6022142fc0",
+    "date": "2025-09-04T11:14:13.319Z",
+    "text": "Min første API besked!",
+    "sender": "user"
+  },
+  {
+    "id": "cc23065b-02dd-4525-b9ed-3952a78a809a",
+    "date": "2025-09-04T11:14:38.622Z",
+    "text": "Min anden API besked!",
+    "sender": "user"
+  },
+  {
+    "id": "e43158b1-4ac6-4fd6-8af9-8d674c07e7c0",
+    "date": "2025-09-04T11:41:57.872Z",
+    "text": "Hello",
+    "sender": "John"
+  },
+  {
+    "id": "92f746bb-7caf-4b72-a102-467bc769d208",
+    "date": "2025-09-04T11:41:57.873Z",
+    "text": "Hi",
+    "sender": "Jane"
+  },
+  {
+    "id": "9a3aa381-c2c7-48d2-9d39-bf05191a4dd8",
+    "date": "2025-09-04T11:49:10.220Z",
+    "text": "hejs",
+    "sender": "user"
+  },
+  {
+    "id": "f08d85e5-a101-45d4-b225-a78c6d274ed5",
+    "date": "2025-09-04T11:49:10.221Z",
+    "text": "goddag",
+    "sender": "user"
+  },
+  {
+    "id": "54495322-1b64-47eb-bcb4-1eaf6d0f3777",
+    "date": "2025-09-10T07:55:21.750Z",
+    "text": "hej med dig i dag",
+    "sender": "user"
+  },
+  {
+    "id": "69be4e92-3386-45e1-90ae-cca8cd6efa63",
+    "date": "2025-09-10T07:55:21.750Z",
+    "text": "hej med dig ",
+    "sender": "user"
+  },
+  {
+    "id": "67aace90-92a5-417d-94d2-b9524d293265",
+    "date": "2025-09-10T08:09:40.922Z",
+    "text": "hej med dig i dag",
+    "sender": "user"
+  },
+  {
+    "id": "ac43b79b-147d-4a50-b39d-0fd343a3b999",
+    "date": "2025-09-10T08:09:40.927Z",
+    "text": "Hej! Det går godt, tak for spørgsmålet. Hvordan har du det?",
+    "sender": "bot"
+  },
+  {
+    "id": "fc8ced6c-6d1a-4f8c-b760-13fd9f006c71",
+    "date": "2025-09-10T08:09:40.927Z",
+    "text": "det går fint tak",
+    "sender": "user"
+  },
+  {
+    "id": "259e278c-4d24-4bf4-8ea7-282cccc734c2",
+    "date": "2025-09-10T08:09:40.927Z",
+    "text": "Det er dejligt at høre! Hvad kan jeg hjælpe dig med i dag?",
+    "sender": "bot"
+  },
+  {
+    "id": "3c2d618a-9e1a-4ec5-ad74-3ba3b3b8ab96",
+    "date": "2025-09-10T08:09:40.927Z",
+    "text": "kan du fortælle mig om vejret",
+    "sender": "user"
+  },
+  {
+    "id": "d71e26a9-617d-4d28-940a-06a90d22ca31",
+    "date": "2025-09-10T08:09:40.927Z",
+    "text": "Jeg kan hjælpe med vejrinformation! Hvilken by eller område er du interesseret i?",
+    "sender": "bot"
+  },
+  {
+    "id": "c5f347e8-7db8-4d8f-bdd5-8e18648a1508",
+    "date": "2025-09-10T08:09:40.927Z",
+    "text": "københavn tak",
+    "sender": "user"
+  },
+  {
+    "id": "714f5379-10b3-4d0d-aa60-93cd0d0da0e1",
+    "date": "2025-09-10T08:09:40.927Z",
+    "text": "I København er det lige nu 16 grader og overskyet. Der er 20% chance for regn i eftermiddag.",
+    "sender": "bot"
+  },
+  {
+    "id": "563363fc-8de8-4375-80e3-101eac899a2e",
+    "date": "2025-09-10T08:09:40.927Z",
+    "text": "skal jeg tage paraply med",
+    "sender": "user"
+  },
+  {
+    "id": "84127793-fc0e-4778-9577-bfbdc6ac5eb7",
+    "date": "2025-09-10T08:09:40.927Z",
+    "text": "Det kan være en god idé at have en paraply med, selvom chancen for regn kun er 20%. Bedre at være forberedt!",
+    "sender": "bot"
+  },
+  {
+    "id": "8920fb72-a34f-4d27-8a0e-b029447a1b6f",
+    "date": "2025-09-10T08:09:40.927Z",
+    "text": "tak for rådet",
+    "sender": "user"
+  },
+  {
+    "id": "2fd1ada4-9d67-4146-be74-941e59b46b5f",
+    "date": "2025-09-10T08:09:40.927Z",
+    "text": "Selv tak! Er der andet jeg kan hjælpe med?",
+    "sender": "bot"
+  },
+  {
+    "id": "27cf05cf-b7a3-4700-95ec-a1aff9e3e9fc",
+    "date": "2025-09-10T08:09:40.927Z",
+    "text": "hvad er klokken",
+    "sender": "user"
+  },
+  {
+    "id": "be88e584-724a-4871-99a7-67ab9249da67",
+    "date": "2025-09-10T08:09:40.927Z",
+    "text": "Det er 14:30 dansk tid. Har du brug for at vide tiden i en anden tidszone?",
+    "sender": "bot"
+  },
+  {
+    "id": "017ed407-92ba-48a5-88b6-fd6cd4fd1a39",
+    "date": "2025-09-10T08:09:40.927Z",
+    "text": "nej tak det var alt",
+    "sender": "user"
+  },
+  {
+    "id": "63baee8d-6187-4bc2-a97e-771ef752d2d6",
+    "date": "2025-09-10T08:09:40.927Z",
+    "text": "Perfekt! Hav en rigtig god dag og kom endelig tilbage hvis du har flere spørgsmål.",
+    "sender": "bot"
+  },
+  {
+    "id": "4431e611-d1f4-418a-aac8-0439bca3f29f",
+    "date": "2025-09-10T08:09:40.927Z",
+    "text": "hej igen",
+    "sender": "user"
+  },
+  {
+    "id": "68d0e790-d42d-4f82-a77a-33fd22208132",
+    "date": "2025-09-10T08:09:40.927Z",
+    "text": "Hej igen! Rart at se dig tilbage. Hvad kan jeg hjælpe med denne gang?",
+    "sender": "bot"
+  },
+  {
+    "id": "cd04e2f9-5a61-4ec4-a19c-6c3da7f76237",
+    "date": "2025-09-10T08:09:40.927Z",
+    "text": "kan du anbefale en god restaurant",
+    "sender": "user"
+  },
+  {
+    "id": "fe02cbfb-6883-4e56-b4bb-5b6f0fdc2c4a",
+    "date": "2025-09-10T08:09:40.927Z",
+    "text": "Selvfølgelig! Hvilken type mad har du lyst til, og hvor skal restauranten være?",
+    "sender": "bot"
+  },
+  {
+    "id": "5fe93a64-6350-429b-a943-243c35eeef23",
+    "date": "2025-09-10T08:09:40.927Z",
+    "text": "italiensk mad i aalborg",
+    "sender": "user"
+  },
+  {
+    "id": "080125ab-b765-461c-b789-2b2a2ea3a8f0",
+    "date": "2025-09-10T08:09:40.927Z",
+    "text": "Jeg kan anbefale Casa Mia og Osteria i Aalborg - begge har fremragende italiensk mad og gode anmeldelser.",
+    "sender": "bot"
+  },
+  {
+    "id": "5e9d25ae-4b63-484e-9e43-41c89b5ed89c",
+    "date": "2025-09-10T08:09:40.927Z",
+    "text": "hvad koster det ca",
+    "sender": "user"
+  },
+  {
+    "id": "a43c4586-1380-46d1-8a13-19d16dc10a29",
+    "date": "2025-09-10T08:09:40.927Z",
+    "text": "En hovedret på disse restauranter koster typisk mellem 150-250 kr. Casa Mia er lidt billigere end Osteria.",
+    "sender": "bot"
+  },
+  {
+    "id": "f0ce2199-8103-4249-a6c2-b036f7ff693a",
+    "date": "2025-09-10T08:09:40.927Z",
+    "text": "skal man bestille bord",
+    "sender": "user"
+  },
+  {
+    "id": "2e41153d-1059-461f-9df9-fb8766777ca1",
+    "date": "2025-09-10T08:09:40.927Z",
+    "text": "Ja, jeg vil anbefale at bestille bord, især til weekender og aftentimer. Begge restauranter er populære.",
+    "sender": "bot"
+  },
+  {
+    "id": "3887c192-a60a-49a0-8524-87ee9f800a98",
+    "date": "2025-09-10T08:09:40.927Z",
+    "text": "tak for hjælpen",
+    "sender": "user"
+  },
+  {
+    "id": "1cc359ed-6616-4b7a-8522-6a8d0286d405",
+    "date": "2025-09-10T08:09:40.927Z",
+    "text": "Det var så lidt! Jeg håber du får en dejlig middag. God appetit!",
+    "sender": "bot"
+  },
+  {
+    "id": "cf42f434-0ed9-43bc-8937-dd280453edc4",
+    "date": "2025-09-10T08:09:40.927Z",
+    "text": "kan du hjælpe med transport",
+    "sender": "user"
+  },
+  {
+    "id": "7c953c8f-531d-4aad-a297-7d61a868b567",
+    "date": "2025-09-10T08:09:40.927Z",
+    "text": "Ja, det kan jeg! Skal du have hjælp til offentlig transport, taxi eller noget andet?",
+    "sender": "bot"
+  },
+  {
+    "id": "fa48006f-2103-42d5-b523-e4711ca1928a",
+    "date": "2025-09-10T08:09:40.927Z",
+    "text": "hvordan kommer jeg til lufthavnen",
+    "sender": "user"
+  },
+  {
+    "id": "25aff27a-f95f-46ed-9455-d43b46daaddd",
+    "date": "2025-09-10T08:09:40.927Z",
+    "text": "Hvilken lufthavn skal du til, og hvor rejser du fra?",
+    "sender": "bot"
+  },
+  {
+    "id": "ce411080-009b-4ebe-99dc-bb50ad69355c",
+    "date": "2025-09-10T08:09:40.927Z",
+    "text": "kastrup fra aarhus",
+    "sender": "user"
+  },
+  {
+    "id": "c037a04a-2ec5-4bfb-9a3e-2456c99529e4",
+    "date": "2025-09-10T08:09:40.927Z",
+    "text": "Fra Aarhus til Kastrup kan du tage toget til København H og derefter metro til lufthavnen. Total rejsetid ca. 4 timer.",
+    "sender": "bot"
+  },
+  {
+    "id": "acfff2ea-bccb-42f6-9558-b6ddbd856143",
+    "date": "2025-09-10T08:09:40.927Z",
+    "text": "hvor meget koster det",
+    "sender": "user"
+  },
+  {
+    "id": "89ef626e-54ce-4afc-a483-d96317c3bbe9",
+    "date": "2025-09-10T08:09:40.927Z",
+    "text": "En togbillet fra Aarhus til København H koster omkring 300 kr, og metro til lufthavnen koster 36 kr mere.",
+    "sender": "bot"
+  },
+  {
+    "id": "0812b769-8adf-4dd0-aaef-a98ecf5a376d",
+    "date": "2025-09-10T08:09:40.927Z",
+    "text": "er der andre muligheder",
+    "sender": "user"
+  },
+  {
+    "id": "cb20575b-3a67-48ec-a61f-7f7c1f290c51",
+    "date": "2025-09-10T08:09:40.927Z",
+    "text": "Du kan også flyve fra Aarhus til København (ca. 45 min), eller tage bus - det er billigere men tager længere tid.",
+    "sender": "bot"
+  },
+  {
+    "id": "87154862-88db-4dd1-992e-174280e82e0a",
+    "date": "2025-09-10T08:09:40.927Z",
+    "text": "hvad med bil",
+    "sender": "user"
+  },
+  {
+    "id": "12d457be-2fbc-422d-baac-c0019bf865b9",
+    "date": "2025-09-10T08:09:40.927Z",
+    "text": "At køre bil tager ca. 3 timer fra Aarhus til Kastrup, plus parkeringsgebyr på omkring 200 kr per dag.",
+    "sender": "bot"
+  },
+  {
+    "id": "2417d233-a44d-4ee6-bdf1-a96beefaba71",
+    "date": "2025-09-10T08:09:40.927Z",
+    "text": "tak det hjælper meget",
+    "sender": "user"
+  },
+  {
+    "id": "208fad25-cc56-4d4d-ad48-6882fd9081cb",
+    "date": "2025-09-10T08:09:40.927Z",
+    "text": "Jeg er glad for at kunne hjælpe! God rejse når den tid kommer.",
+    "sender": "bot"
+  }
+]
