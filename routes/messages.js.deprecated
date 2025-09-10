@@ -1,3 +1,8 @@
+// DEPRECATED: This messages system has been consolidated into the chats system
+// The chats system provides better organization with conversations containing multiple messages
+// Keep this file for version history and reference
+// Use /chats endpoints instead: POST /chats, GET /chats/:id/messages, POST /chats/:id/messages
+
 import express from "express";
 import fs from "fs/promises";
 import { randomUUID } from "crypto";
