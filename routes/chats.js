@@ -30,9 +30,7 @@ router.post("/", async (req, res) => {
     const { title, text, sender } = req.body;
 
     if (!title || !text || !sender) {
-      return res
-        .status(400)
-        .json({ error: "Title, text and sender required." });
+      return res.status(400).json({ error: "Title, text and sender required." });
     }
 
     const newChat = {
@@ -144,13 +142,15 @@ router.delete("/:chatId/messages/:messageId", async (req, res) => {
   try {
     const chats = await readChats();
     const { chatId, messageId } = req.params;
-    
+
     const chat = chats.find((chat) => chat.id === chatId);
     if (!chat) {
       return res.status(404).json({ error: "Chat not found" });
     }
 
-    const messageIndex = chat.messages.findIndex((message) => message.id === messageId);
+    const messageIndex = chat.messages.findIndex(
+      (message) => message.id === messageId
+    );
     if (messageIndex === -1) {
       return res.status(404).json({ error: "Message not found" });
     }
@@ -159,7 +159,7 @@ router.delete("/:chatId/messages/:messageId", async (req, res) => {
     await writeChats(chats);
     res.status(204).send();
   } catch (error) {
-    res.status(500).json({ error: "Server error" });
+    res.stsatus(500).json({ error: "Server error" });
   }
 });
 
